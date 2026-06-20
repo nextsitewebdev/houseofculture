@@ -10,9 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0E0B09;
-  --espresso:#17110D;
-  --clay-deep:#211711;
+  --ink:#0B0807;
+  --espresso:#1A130D;
+  --clay-deep:#251812;
   --clay:#33221A;
   --terracotta:#B5532A;
   --terracotta-bright:#C9602F;
@@ -162,12 +162,12 @@ p{color:var(--bone-dim);font-weight:300}
 @keyframes cue{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
 
 /* ---------- glow divider ---------- */
-.glow-line{position:relative;height:1px;background:var(--line-soft)}
+.glow-line{position:relative;height:1px;background:var(--line-soft);z-index:5}
 .glow-line::before{
   content:"";position:absolute;left:50%;top:-1px;transform:translateX(-50%);
-  width:min(60%,560px);height:3px;border-radius:50%;
+  width:min(68%,640px);height:3px;border-radius:50%;
   background:radial-gradient(ellipse at center,var(--amber-glow),transparent 70%);
-  filter:blur(2px);opacity:.7;
+  filter:blur(2px);opacity:.85;
 }
 
 /* ---------- layout ---------- */
@@ -454,6 +454,7 @@ section{position:relative}
 </section>
 
 <!-- CHEF -->
+<div class="glow-line"></div>
 <section class="chef" id="chef">
   <div class="wrap">
     <div class="chef-grid">
@@ -479,6 +480,7 @@ section{position:relative}
 </section>
 
 <!-- CHAOS MENU -->
+<div class="glow-line"></div>
 <section class="menu" id="menu">
   <div class="wrap">
     <div class="menu-head reveal">
@@ -539,6 +541,7 @@ section{position:relative}
 </section>
 
 <!-- REVIEWS -->
+<div class="glow-line"></div>
 <section class="reviews" id="reviews">
   <div class="wrap">
     <div class="section-head reveal" style="margin-left:auto;margin-right:auto;text-align:center">
@@ -582,6 +585,7 @@ section{position:relative}
 </section>
 
 <!-- BOOK -->
+<div class="glow-line"></div>
 <section class="book">
   <div class="wrap">
     <div class="reveal">
@@ -627,7 +631,7 @@ section{position:relative}
     </div>
     <div class="foot-base">
       <p>© 2026 House of Culture · Hong Kong</p>
-      <p>Demo site · Built by Ascend</p>
+      <p><a href="#" style="color:var(--bone-faint)">Privacy Policy</a></p>
     </div>
   </div>
 </footer>
